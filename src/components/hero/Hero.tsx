@@ -24,7 +24,7 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="font-mono text-sm text-gold"
           >
-            {profile.title}
+            {profile.headline.join(" · ")}
           </m.p>
           <m.h1
             initial={{ opacity: 0, y: 14 }}

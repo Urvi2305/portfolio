@@ -10,13 +10,13 @@ export const experience: Job[] = [
     location: "Ahmedabad",
     domain: "Payments · Inventory Management · Precious Metals Trading (UK client)",
     bullets: [
+      "Own end-to-end technical architecture for the platform, from tech stack selection and database design to system structure, while directly managing client communication, task allocation, and technical decisions for the delivery team, collaborating remotely with the UK client across overlapping hours.",
       "Built payment orchestration services integrating 5+ payment providers using FastAPI, PostgreSQL, Redis, and Kafka, enabling reliable transaction processing across multiple payment channels for a UK-based precious metals trading platform.",
       "Designed payment orchestration as an admin-configurable system, the client switches between multiple payment gateways with zero engineering intervention, cutting feature-change lead time by ~70%.",
       "Redesigned a real-time pricing distribution system with WebSockets and Redis, eliminating polling and delivering consistent, real-time price updates across concurrent user sessions.",
+      "Improved platform reliability through proactive maintenance, monitoring, and query/schema optimisation, contributing to a 25–30% improvement in customer retention.",
       "Executed a zero-downtime migration of 10,000+ user, transaction, and inventory records, maintaining full production availability throughout.",
-      "Designed a centralised, event-driven notification platform for inventory, orders, payments, and customer onboarding, with real-time WebSocket delivery, read/unread state management, and delivery-status tracking.",
-      "Improved database performance through indexing, query optimisation, and schema changes, reducing query latency by up to 40%.",
-    ],
+      "Designed a centralised, event-driven notification platform for inventory, orders, payments, and customer onboarding, with real-time WebSocket delivery, read/unread state management, and delivery-status tracking.",    ],
   },
   {
     id: "citrusbug",
@@ -27,8 +27,10 @@ export const experience: Job[] = [
     location: "Ahmedabad",
     domain: "SaaS · AI · Analytics · Marketing Automation (global clients)",
     bullets: [
+      "Led end-to-end technical design for multiple client platforms, selecting the tech stack, structuring databases, and defining system architecture while coordinating directly with clients remotely across overlapping time zones.",
       "Built 3-5 full backend services using Django and FastAPI across SaaS, AI, and analytics platforms for global clients, alongside Node.js-based systems.",
       "Developed real-time voice processing and AI-automation workflows using Python with Deepgram and OpenAI transcription, summarisation, automation pipelines.",
+      "Built a pub/sub-based analytics pipeline (AWS SNS/SQS) tracking email and image-click engagement across marketing campaigns, enabling real-time campaign performance insights.",
       "Reduced PostgreSQL query latency by 80%+ through execution-plan analysis, indexing, and query rewriting one of the highest-impact performance gains on the team.",
       "Implemented Redis caching, cutting API response times by 50% for frequently accessed workloads across multiple client platforms.",
       "Implemented event-driven architectures using Apache Kafka for asynchronous processing across marketing and analytics platforms.",

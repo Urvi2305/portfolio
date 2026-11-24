@@ -3,6 +3,7 @@ import { IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { MotionProvider } from "@/components/providers/MotionProvider";
+import { profile } from "@/content/profile";
 import "./globals.css";
 
 const plexSans = IBM_Plex_Sans({
@@ -19,26 +20,27 @@ const plexMono = IBM_Plex_Mono({
   display: "swap",
 });
 
-const siteUrl = "https://urvi-solanki.vercel.app";
+const siteTitle = `${profile.name}, ${profile.headline.join(" · ")}`;
+const siteDescription =
+  "Senior Backend Engineer and Technical Lead building payment orchestration, AI-powered search and automation, and event-driven systems with Python, FastAPI, Kafka, and PostgreSQL.";
+const shareDescription =
+  "Payment orchestration, AI-powered search and automation, and real-time infrastructure: 5+ years building backend systems that move money and data reliably.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
-  title: "Urvi Solanki, Senior Backend Engineer",
-  description:
-    "Senior Backend Engineer building payment orchestration, event-driven pipelines, and real-time infrastructure with Python, Node.js, Kafka, and Postgres.",
+  metadataBase: new URL(profile.siteUrl),
+  title: siteTitle,
+  description: siteDescription,
   openGraph: {
-    title: "Urvi Solanki, Senior Backend Engineer",
-    description:
-      "Payment orchestration, event-driven pipelines, and real-time infrastructure 5+ years building backend systems that move money and data reliably.",
-    url: siteUrl,
-    siteName: "Urvi Solanki",
+    title: siteTitle,
+    description: shareDescription,
+    url: profile.siteUrl,
+    siteName: profile.name,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Urvi Solanki, Senior Backend Engineer",
-    description:
-      "Payment orchestration, event-driven pipelines, and real-time infrastructure 5+ years building backend systems that move money and data reliably.",
+    title: siteTitle,
+    description: shareDescription,
   },
 };
 

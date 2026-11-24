@@ -15,12 +15,15 @@ export function ContactSection() {
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-ink-muted">
             Open to remote roles worldwide, and to relocating for the right team. Based in{" "}
-            {profile.location} happy to work across time zones.
+            {profile.location}, happy to work across time zones.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Button href={`mailto:${profile.email}`}>{profile.email}</Button>
             <Button href={profile.linkedin} variant="ghost" external>
               LinkedIn ↗
+            </Button>
+            <Button href={profile.github} variant="ghost" external>
+              GitHub ↗
             </Button>
           </div>
         </RevealOnScroll>

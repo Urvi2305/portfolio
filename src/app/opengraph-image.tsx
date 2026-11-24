@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { profile } from "@/content/profile";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -27,13 +28,13 @@ export default async function Image() {
           <div style={{ width: 14, height: 14, borderRadius: 999, background: "#35d0a0" }} />
         </div>
         <div style={{ display: "flex", color: "#d4a24c", fontSize: 28 }}>
-          Senior Backend Engineer
+          {profile.headline.join(" · ")}
         </div>
         <div style={{ display: "flex", color: "#edeff2", fontSize: 64, fontWeight: 700, marginTop: 12 }}>
-          Urvi Solanki
+          {profile.name}
         </div>
         <div style={{ display: "flex", color: "#7c8792", fontSize: 26, marginTop: 24, maxWidth: 900 }}>
-          Payment orchestration · event-driven pipelines · real-time infrastructure
+          Payment orchestration · AI-powered search & automation · event-driven pipelines
         </div>
       </div>
     ),
