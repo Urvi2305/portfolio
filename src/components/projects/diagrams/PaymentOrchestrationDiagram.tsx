@@ -8,20 +8,14 @@ const orchestrator = { x: 320, y: 122 };
 const ledger = { x: 320, y: 336 };
 
 const gateways = [
-  { x: 100, y: 229, label: "Card Gateway" },
-  { x: 248, y: 229, label: "Bank Transfer" },
-  { x: 396, y: 229, label: "Terminal Payment" },
-  { x: 544, y: 229, label: "Pay by Link Payment" },
+  { x: 140, y: 229, label: "Provider A" },
+  { x: 320, y: 229, label: "Provider B" },
+  { x: 500, y: 229, label: "Provider C" },
 ];
 
 type Scenario = { gateway: number; down?: number; reroute?: number };
 
-const scenarios: Scenario[] = [
-  { gateway: 1 },
-  { gateway: 0, down: 0, reroute: 2 },
-  { gateway: 3 },
-  { gateway: 2, down: 2, reroute: 1 },
-];
+const scenarios: Scenario[] = [{ gateway: 0 }, { gateway: 1 }, { gateway: 2 }];
 
 const CYCLE_MS = 3600;
 
@@ -40,7 +34,7 @@ export function PaymentOrchestrationDiagram() {
 
   return (
     <div ref={ref}>
-      <DiagramCanvas caption="Admin-configurable routing gateway down, orchestrator reroutes automatically">
+      <DiagramCanvas caption="Multi-tenant payment service · 3 applications share one integration layer for 3 providers">
         <Edge from={orderService} to={orchestrator} />
         {gateways.map((g) => (
           <Edge key={g.label} from={orchestrator} to={g} />
@@ -49,8 +43,8 @@ export function PaymentOrchestrationDiagram() {
           <Edge key={`${g.label}-ledger`} from={g} to={ledger} />
         ))}
 
-        <Node x={orderService.x} y={orderService.y} label="Order Service" />
-        <Node x={orchestrator.x} y={orchestrator.y} label="Orchestrator" active sublabel="admin-configured" />
+        <Node x={orderService.x} y={orderService.y} label="3 Applications" />
+        <Node x={orchestrator.x} y={orchestrator.y} label="Payment Service" active sublabel="multi-tenant" />
         {gateways.map((g, i) => (
           <Node
             key={g.label}

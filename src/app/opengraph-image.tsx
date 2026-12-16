@@ -34,7 +34,7 @@ export default async function Image() {
           {profile.name}
         </div>
         <div style={{ display: "flex", color: "#7c8792", fontSize: 26, marginTop: 24, maxWidth: 900 }}>
-          Payment orchestration · AI-powered search & automation · event-driven pipelines
+          Trading & payment microservices · distributed systems · generative AI
         </div>
       </div>
     ),

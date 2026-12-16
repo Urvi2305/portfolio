@@ -15,11 +15,8 @@ const diagramComponents: Record<DiagramKey, React.ComponentType> = {
 export function ProjectCard({ project }: { project: Project }) {
   return (
     <RevealOnScroll className="rounded-xl border border-wire bg-surface/60 p-6 sm:p-8">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h3 className="text-xl font-semibold text-ink">{project.name}</h3>
-        <span className="font-mono text-xs text-ink-faint">{project.period}</span>
-      </div>
-      <p className="mt-1 text-sm text-gold">{project.company}</p>
+      <h3 className="text-xl font-semibold text-ink">{project.name}</h3>
+      {project.company && <p className="mt-1 text-sm text-gold">{project.company}</p>}
       <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-muted">{project.summary}</p>
 
       <ul className="mt-5 space-y-2">

@@ -18,8 +18,7 @@ export type DiagramKey =
 export interface Project {
   slug: string;
   name: string;
-  company: string;
-  period: string;
+  company?: string;
   stack: string[];
   summary: string;
   bullets: string[];
@@ -44,5 +43,5 @@ export interface Award {
   title: string;
   org: string;
   period: string;
-  description: string;
+  description?: string;
 }

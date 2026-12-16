@@ -16,11 +16,9 @@ export const awards: Award[] = [
       "Diagnosed and resolved critical performance issues on the precious metals trading platform, enabling it to handle production load while the new system was built in parallel.",
   },
   {
-    title: "Employee of the Quarter",
-    org: "Citrusbug Technolabs",
-    period: "Q4 2023",
-    description:
-      "Independently delivered critical backend systems and executed a zero-downtime database migration on an aggressive timeline without senior oversight.",
+    title: "AI Integration Hackathon",
+    org: "Bacancy Technology",
+    period: "2025",
   },
   {
     title: "Employee of the Year for Excellence",
@@ -28,5 +26,12 @@ export const awards: Award[] = [
     period: "2024",
     description:
       "Consistent high-impact delivery and technical excellence across backend and AI-driven projects, with end-to-end ownership of integration work.",
+  },
+  {
+    title: "Employee of the Quarter",
+    org: "Citrusbug Technolabs",
+    period: "Q4 2023",
+    description:
+      "Independently delivered critical backend systems and executed a zero-downtime database migration on an aggressive timeline without senior oversight.",
   },
 ];

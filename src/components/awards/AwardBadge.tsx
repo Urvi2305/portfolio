@@ -9,7 +9,9 @@ export function AwardBadge({ award }: { award: Award }) {
         <span className="shrink-0 font-mono text-xs text-ink-faint">{award.period}</span>
       </div>
       <p className="mt-1 text-sm text-ink-muted">{award.org}</p>
-      <p className="mt-3 text-sm leading-relaxed text-ink-muted">{award.description}</p>
+      {award.description && (
+        <p className="mt-3 text-sm leading-relaxed text-ink-muted">{award.description}</p>
+      )}
     </RevealItem>
   );
 }

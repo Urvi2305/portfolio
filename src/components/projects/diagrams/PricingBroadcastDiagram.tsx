@@ -8,13 +8,14 @@ const clientBefore = { x: 130, y: 220 };
 
 const priceServiceAfter = { x: 150, y: 40 };
 const clientsAfter = [
-  { x: 55, y: 220 },
-  { x: 150, y: 220 },
-  { x: 245, y: 220 },
+  { x: 42, y: 220 },
+  { x: 114, y: 220 },
+  { x: 186, y: 220 },
+  { x: 258, y: 220 },
 ];
 
 const POLL_CYCLE = 1100;
-const PUSH_CYCLE = 3000;
+const PUSH_CYCLE = 2000;
 
 export function PricingBroadcastDiagram() {
   const { ref, active } = useDiagramActive();
@@ -36,10 +37,10 @@ export function PricingBroadcastDiagram() {
 
   return (
     <div ref={ref} className="grid gap-4 sm:grid-cols-2">
-      <DiagramCanvas viewBox="0 0 260 260" caption={`Before · polling · ~${reqRate} req/min`}>
+      <DiagramCanvas viewBox="0 0 260 260" caption={`Before · redundant external API calls · ~${reqRate} req/min`}>
         <Edge from={clientBefore} to={priceServiceBefore} dashed />
         <Node x={priceServiceBefore.x} y={priceServiceBefore.y} label="Price Service" width={140} />
-        <Node x={clientBefore.x} y={clientBefore.y} label="Client" width={100} />
+        <Node x={clientBefore.x} y={clientBefore.y} label="App" width={100} />
         <PacketDot
           key={`req-${pollTick}`}
           from={clientBefore}
@@ -59,13 +60,13 @@ export function PricingBroadcastDiagram() {
         />
       </DiagramCanvas>
 
-      <DiagramCanvas viewBox="0 0 300 260" caption="Now · WebSocket push · 1 broadcast → 3 clients">
+      <DiagramCanvas viewBox="0 0 300 260" caption="Now · Redis + WebSocket push every 2 s → 4 applications">
         {clientsAfter.map((c) => (
           <Edge key={c.x} from={priceServiceAfter} to={c} dashed />
         ))}
         <Node x={priceServiceAfter.x} y={priceServiceAfter.y} label="Price Service" width={150} active />
         {clientsAfter.map((c, i) => (
-          <Node key={c.x} x={c.x} y={c.y} label={`Client ${i + 1}`} width={80} />
+          <Node key={c.x} x={c.x} y={c.y} label={`App ${i + 1}`} width={64} />
         ))}
         {clientsAfter.map((c, i) => (
           <PacketDot

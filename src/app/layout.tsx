@@ -31,9 +31,9 @@ const plexMono = localFont({
 
 const siteTitle = `${profile.name}, ${profile.headline.join(" · ")}`;
 const siteDescription =
-  "Senior Backend Engineer and Technical Lead building payment orchestration, AI-powered search and automation, and event-driven systems with Python, FastAPI, Kafka, and PostgreSQL.";
+  "Senior Python Backend Engineer with 5+ years across trading, payment systems, logistics, SaaS and AI-powered platforms. FastAPI, Django, distributed systems and database optimization.";
 const shareDescription =
-  "Payment orchestration, AI-powered search and automation, and real-time infrastructure: 5+ years building backend systems that move money and data reliably.";
+  "Production-grade Python microservices for trading and payments, plus generative-AI workflows: 5+ years from system design to production.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.siteUrl),

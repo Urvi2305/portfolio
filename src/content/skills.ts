@@ -2,38 +2,44 @@ import type { SkillGroup } from "./types";
 
 export const skills: SkillGroup[] = [
   {
-    category: "Primary languages & frameworks",
-    items: ["Python", "Django", "FastAPI", "Flask"],
+    category: "Languages & frameworks",
+    items: ["Python", "FastAPI", "Django", "Flask", "Node.js", "TypeScript"],
   },
   {
-    category: "Secondary languages & frameworks",
-    items: ["Node.js", "TypeScript", "Express.js", "NestJS", "JavaScript ES6+", "PHP", "Laravel"],
-  },
-  {
-    category: "Databases & caching",
-    items: ["PostgreSQL", "Redis", "MySQL", "MongoDB", "Query optimisation", "Zero-downtime migrations"],
-  },
-  {
-    category: "Infrastructure & DevOps",
-    items: ["Apache Kafka", "AWS (S3, SNS, SES, SQS, Lambda)", "Docker", "GitHub Actions", "WebSocket", "REST API design"],
-  },
-  {
-    category: "System design",
+    category: "Backend engineering",
     items: [
-      "Distributed systems",
-      "Microservices architecture",
-      "Event-driven design",
-      "Pub/sub patterns",
-      "Payment integration",
-      "API performance optimisation",
+      "System Design",
+      "Microservices",
+      "Distributed Systems",
+      "REST APIs",
+      "WebSockets",
+      "Event-Driven Architecture",
+      "OOP",
+      "Design Patterns",
     ],
   },
   {
-    category: "AI & search integrations",
-    items: ["OpenAI", "Deepgram", "Pinecone (vector search)", "Embeddings"],
+    category: "Databases & caching",
+    items: ["PostgreSQL", "Redis", "MySQL", "MongoDB", "Query Optimization", "Database Design"],
   },
   {
-    category: "Testing",
-    items: ["Jest, 85%+ automated coverage"],
+    category: "Cloud & infrastructure",
+    items: ["AWS (S3, SES, SNS, SQS, Lambda, ECS, CloudWatch)", "Apache Kafka", "Docker", "CI/CD"],
+  },
+  {
+    category: "Generative AI",
+    items: [
+      "OpenAI",
+      "Leap AI",
+      "Pinecone",
+      "Deepgram",
+      "Prompt Engineering",
+      "Semantic Search",
+      "Vector Embeddings",
+    ],
+  },
+  {
+    category: "Testing & security",
+    items: ["Pytest", "Jest", "unittest", "JWT", "OAuth 2.0"],
   },
 ];
