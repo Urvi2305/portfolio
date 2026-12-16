@@ -28,6 +28,30 @@ export function ProjectCard({ project }: { project: Project }) {
         ))}
       </ul>
 
+      {project.caseStudies && project.caseStudies.length > 0 && (
+        <div className={`mt-6 grid gap-4 ${project.caseStudies.length > 1 ? "lg:grid-cols-2" : ""}`}>
+          {project.caseStudies.map((study) => (
+            <article key={study.title} className="rounded-lg border border-wire bg-surface p-5">
+              <h4 className="text-sm font-semibold text-ink">{study.title}</h4>
+              <dl className="mt-3 space-y-3 text-sm leading-relaxed text-ink-muted">
+                {(
+                  [
+                    ["Problem", study.problem],
+                    ["Approach", study.approach],
+                    ["Result", study.result],
+                  ] as const
+                ).map(([label, text]) => (
+                  <div key={label}>
+                    <dt className="font-mono text-xs text-signal">{label}</dt>
+                    <dd className="mt-1">{text}</dd>
+                  </div>
+                ))}
+              </dl>
+            </article>
+          ))}
+        </div>
+      )}
+
       <div className="mt-5 flex flex-wrap gap-2">
         {project.stack.map((tech) => (
           <span

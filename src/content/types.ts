@@ -15,6 +15,13 @@ export type DiagramKey =
   | "pricing-broadcast"
   | "booking-split-payment";
 
+export interface CaseStudy {
+  title: string;
+  problem: string;
+  approach: string;
+  result: string;
+}
+
 export interface Project {
   slug: string;
   name: string;
@@ -22,6 +29,7 @@ export interface Project {
   stack: string[];
   summary: string;
   bullets: string[];
+  caseStudies?: CaseStudy[];
   diagrams?: DiagramKey[];
 }
 

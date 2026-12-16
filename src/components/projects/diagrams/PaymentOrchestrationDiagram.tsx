@@ -34,7 +34,7 @@ export function PaymentOrchestrationDiagram() {
 
   return (
     <div ref={ref}>
-      <DiagramCanvas caption="Multi-tenant payment service · 3 applications share one integration layer for 3 providers">
+      <DiagramCanvas caption="Multi-tenant payment service · each tenant's config selects its live provider">
         <Edge from={orderService} to={orchestrator} />
         {gateways.map((g) => (
           <Edge key={g.label} from={orchestrator} to={g} />

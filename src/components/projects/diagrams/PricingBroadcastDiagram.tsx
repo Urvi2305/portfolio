@@ -19,17 +19,14 @@ const PUSH_CYCLE = 2000;
 
 export function PricingBroadcastDiagram() {
   const { ref, active } = useDiagramActive();
-  const [reqRate, setReqRate] = useState(47);
   const [pollTick, setPollTick] = useState(0);
   const [pushTick, setPushTick] = useState(0);
 
   useEffect(() => {
     if (!active) return;
-    const rateId = setInterval(() => setReqRate(44 + Math.round(Math.random() * 8)), POLL_CYCLE);
     const pollId = setInterval(() => setPollTick((t) => t + 1), POLL_CYCLE);
     const pushId = setInterval(() => setPushTick((t) => t + 1), PUSH_CYCLE);
     return () => {
-      clearInterval(rateId);
       clearInterval(pollId);
       clearInterval(pushId);
     };
@@ -37,7 +34,7 @@ export function PricingBroadcastDiagram() {
 
   return (
     <div ref={ref} className="grid gap-4 sm:grid-cols-2">
-      <DiagramCanvas viewBox="0 0 260 260" caption={`Before · redundant external API calls · ~${reqRate} req/min`}>
+      <DiagramCanvas viewBox="0 0 260 260" caption="Before · redundant external API calls">
         <Edge from={clientBefore} to={priceServiceBefore} dashed />
         <Node x={priceServiceBefore.x} y={priceServiceBefore.y} label="Price Service" width={140} />
         <Node x={clientBefore.x} y={clientBefore.y} label="App" width={100} />
