@@ -15,7 +15,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/urvi-solanki-a59386247/",
   github: "https://github.com/Urvi2305",
   siteUrl: "https://portfolio-iota-ivory-ap5muqoxnk.vercel.app",
-  resumeHref: "/Urvi_Senior_Backend_Engineer.pdf",
+  resumeHref: "resume/Urvi_Senior_Backend_Engineer.pdf",
   coreStack: ["Python", "Django", "FastAPI", "Node.js", "Express", "PostgreSQL", "MySQL", "Redis", "Kafka", "AWS"],
   status: [
     { label: "OPEN_TO_REMOTE", tone: "signal" as const },
